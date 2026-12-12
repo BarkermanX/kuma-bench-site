@@ -49,4 +49,4 @@ If this policy changes, the new version will be posted on this page with a new d
 
 ## Contact
 
-Questions? Open an issue at https://github.com/BarkermanX/kuma-bench/issues.
+Questions? Open an issue at https://github.com/BarkermanX/kuma-bench-site/issues.
